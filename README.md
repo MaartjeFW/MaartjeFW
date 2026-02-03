@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+## Cytometry in R - Starter questions
+Location: Netherlands
+- favorite Fluophore Spark NIR
+- Previous coding experience: .....
+- What I hope to get from this course: use R for my flow data
+
 <!--
 **MaartjeFW/MaartjeFW** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
